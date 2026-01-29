@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Eventora – Discover Inspiring Events</title>
+
+  <!-- Social Preview -->
+  <meta property="og:title" content="Eventora – Discover Inspiring Events">
+  <meta property="og:description" content="Explore workshops, conferences, and networking events all in one place.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+  <meta property="og:type" content="website">
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <style>
+    :root {
+      --beige: #f6f1e7;
+      --dark-beige: #e9dfcf;
+      --orange: #e67e22;
+      --dark-orange: #cf6d17;
+      --text-dark: #3a2f2f;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+      background-color: var(--beige);
+      color: var(--text-dark);
+      line-height: 1.6;
+    }
+
+    /* ---------- NAV ---------- */
+    header {
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header h1 {
+      color: var(--orange);
+      font-size: 26px;
+      letter-spacing: 1px;
+    }
+
+    nav a {
+      margin-left: 25px;
+      text-decoration: none;
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+
+    nav a i {
+      margin-right: 6px;
+      color: var(--orange);
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      padding: 80px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      max-width: 520px;
+    }
+
+    .hero-text h2 {
+      font-size: 46px;
+      margin-bottom: 15px;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+
+    .hero-text small {
+      color: #777;
+      font-size: 14px;
+    }
+
+    .hero-text button {
+      margin-top: 25px;
+      background: var(--orange);
+      color: white;
+      border: none;
+      padding: 14px 28px;
+      font-size: 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .hero-text button:hover {
+      background: var(--dark-orange);
+    }
+
+    .hero-image img {
+      width: 380px;
+      border-radius: 22px;
+      box-shadow: 0 18px 35px rgba(0,0,0,0.15);
+    }
+
+    /* ---------- EVENTS ---------- */
+    .events {
+      padding: 70px 60px;
+    }
+
+    .events h3 {
+      text-align: center;
+      font-size: 34px;
+      margin-bottom: 45px;
+    }
+
+    .event-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .event-card {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+      transition: transform 0.3s;
+    }
+
+    .event-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .event-card img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+    }
+
+    .event-content {
+      padding: 22px;
+    }
+
+    .event-content h4 {
+      color: var(--orange);
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .event-info {
+      font-size: 14px;
+      color: #666;
+      margin-bottom: 12px;
+    }
+
+    .event-info i {
+      margin-right: 6px;
+      color: var(--orange);
+    }
+
+    .event-content p {
+      font-size: 15px;
+      margin-bottom: 18px;
+    }
+
+    .event-content button {
+      background: transparent;
+      border: 2px solid var(--orange);
+      color: var(--orange);
+      padding: 10px 18px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: 500;
+    }
+
+    .event-content button:hover {
+      background: var(--orange);
+      color: white;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: var(--dark-beige);
+      text-align: center;
+      padding: 25px;
+      font-size: 14px;
+      margin-top: 60px;
+    }
+
+    /* ---------- MOBILE ---------- */
+    @media (max-width: 768px) {
+      header {
+        padding: 20px;
+      }
+
+      .hero, .events {
+        padding: 50px 20px;
+      }
+
+      .hero-text h2 {
+        font-size: 36px;
+      }
+
+      .hero-image img {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <header>
+    <h1>Eventora</h1>
+    <nav>
+      <a href="#"><i class="fa-solid fa-house"></i>Home</a>
+      <a href="#"><i class="fa-solid fa-calendar-days"></i>Events</a>
+      <a href="#"><i class="fa-solid fa-envelope"></i>Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Discover Inspiring Events</h2>
+      <p>
+        Workshops, conferences, and networking experiences designed to help
+        you learn, connect, and grow.
+      </p>
+      <small>A curated platform highlighting professional and creative events.</small>
+      <br>
+      <button>Explore Events <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Event audience">
+    </div>
+  </section>
+
+  <!-- EVENTS -->
+  <section class="events">
+    <h3>Featured Events</h3>
+
+    <div class="event-grid">
+
+      <div class="event-card">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Workshop">
+        <div class="event-content">
+          <h4>Creative Design Workshop</h4>
+          <div class="event-info">
+            <i class="fa-solid fa-calendar"></i>Upcoming &nbsp;
+            <i class="fa-solid fa-location-dot"></i>Islamabad
+          </div>
+          <p>Hands-on sessions exploring modern UI/UX and design thinking.</p>
+          <button>View Details</button>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <img src="https://images.unsplash.com/photo-1503428593586-e225b39bddfe" alt="Conference">
+        <div class="event-content">
+          <h4>Tech & Innovation Conference</h4>
+          <div class="event-info">
+            <i class="fa-solid fa-calendar"></i>Upcoming &nbsp;
+            <i class="fa-solid fa-location-dot"></i>Lahore
+          </div>
+          <p>Insights from industry leaders on startups and emerging tech.</p>
+          <button>View Details</button>
+        </div>
+      </div>
+
+      <div class="event-card">
+        <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?auto=format&fit=crop&w=1000&q=80" alt="Networking">
+        <div class="event-content">
+          <h4>Entrepreneur Networking Night</h4>
+          <div class="event-info">
+            <i class="fa-solid fa-calendar"></i>Upcoming &nbsp;
+            <i class="fa-solid fa-location-dot"></i>Karachi
+          </div>
+          <p>Meet founders, investors, and professionals in one space.</p>
+          <button>View Details</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    © Eventora — All rights reserved
+  </footer>
+
+</body>
+</html>
